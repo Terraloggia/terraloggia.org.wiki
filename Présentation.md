@@ -5,3 +5,4 @@ Les lieux resources inspirant :
 Les projets de soutien potentiel :
 
 - https://terredeliens.org/provence-alpes-cote-d-azur.html
+- https://kpacite.initiative.place/
